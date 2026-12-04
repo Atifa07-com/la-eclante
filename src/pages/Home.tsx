@@ -4,6 +4,7 @@ import heroProduct from "@/assets/hero-product.jfif";
 import aboutPortrait from "@/assets/doctors image.jfif";
 import { Button } from "@/components/ui/button";
 import DermatologistCTA from "@/components/marketing/DermatologistCTA";
+import ReviewsSection from "@/components/marketing/ReviewsSection";
 import { fetchProducts, formatMoney, type ShopifyProduct } from "@/lib/shopify";
 import { Leaf, ShieldCheck, Sparkles, ArrowRight } from "lucide-react";
 
@@ -65,6 +66,8 @@ const Home = () => {
           </div>
         </div>
       </section>
+
+      <ReviewsSection />
 
       <DermatologistCTA variant="home" />
 
