@@ -1,5 +1,6 @@
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
+import ReviewsSection from "@/components/marketing/ReviewsSection";
 import { fetchProducts, formatMoney, type ShopifyProduct } from "@/lib/shopify";
 
 const HIDDEN_ROUTINE_HANDLES = new Set([
@@ -56,6 +57,8 @@ const Shop = () => {
           Every LA-ECLANTE product is Dermatologist-tested, clinically restorative care formulated for reactive skin.
         </p>
       </header>
+
+      <ReviewsSection />
 
       <div className="container-wide pb-6 flex flex-wrap items-center gap-3">
         <div className="ml-auto flex items-center gap-2 text-[11px] uppercase tracking-[0.16em] text-muted-foreground">
